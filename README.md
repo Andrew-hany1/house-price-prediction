@@ -1,3 +1,3 @@
 ## Dataset
-WELFake dataset: <https://www.kaggle.com/datasets/huyngohoang/housingcsv?resource=download>
-Download it and place the CSV at dataset/WELFake_Dataset.csv
+Housing dataset (5000 rows): https://www.kaggle.com/datasets/huyngohoang/housingcsv
+Place `Housing.csv` in the same folder as `main.py`. 
